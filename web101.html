@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+      
+        <title> Chess Monday's </title>
+        <link rel="icon" href="./img/chessKingLogo.png">
+        <link rel="stylesheet" href="./styles.css">
+    </head>
+    
+    <body>
+        <div class="header-container">
+            <h1 class="header-item">Chess Mondays</h1>
+            
+            <img id="header-img" src="./img/chessKingLogo.png" width="50"/>
+            <h4 class="header-item">Griffin's Chess club</h4>
+            <h3 > Where you can have fun and master strategy!</h3>
+            <button id="motionToggle">Reduce Motion</button>
+        </div>
+        
+        <div class="navbar">
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#chessAdvice">Advice</a></li>
+                <li><a href="#theEvent">The Event</a></li>
+                <li><a href="#cInfo">Contact Information</a></li>
+                <li><a href="#majorLinks">Links</a></li>  
+                
+                <li> <a href="#registration">Register</a></li>
+                <li><button type="button" id="theme-button">Toggle Dark/Light</button></li>
+            </ul>    
+        </div>    
+        
+        </div>
+        <main>
+        <div id="about">
+        <h2>About the Event</h2>
+        <p>At my library there are weekly chess meetings. 
+            Here is my website to help people find information 
+            about the meetings.
+             You can also use this webpage to learn more 
+             about chess.
+            Anyone can come and join whether young or old. The event is 
+            hosted by our library coordinator, Ms. Bea.
+        </p>
+        </div>
+        <div>
+            <h3>What to Expect</h3>
+            <h4>Here is why you should come</h4>
+            <ul class="whyComeList">
+                <li> <b>Chess:</b> Learn to play Chess!</li>
+                <li> <b>Strategy:</b> Improve your strategy!</li>
+                <li> <b>People:</b> Meet interesting people!</li>
+            </ul>
+            
+            
+        </div>
+       <div class="eventLabels" id="theEvent">
+            <h3 class="imageSchedule">Event Schedule</h3>
+            <h3>Sharpen your mind</h3>
+       </div> 
+        <div class="event-container">
+            
+            <img class="imageSchedule" alt="The event is only on mondays" src="./img/chessMondaysSchedule.png"  height="200px" with="300px"/>
+            <img alt="Image description" src="./img/chess.jpg"/>
+        </div>
+         <p>The chess meetings take place on most mondays except holidays. It takes place from
+                6:30pm to 8:00pm.
+        </p>
+        
+        
+        <h3>The Average Session</h3>
+        <p>Meetings come with many chess boards and pieces. No need to bring your own!</p>
+        <img alt="Image showing a chess board" id="chessBoard" src="./img/chessStrategy.jpg"/>
+       
+        <h3 id="chessRankingsTitle">Chess Rankings</h3>
+        <div class="chessRankings">
+                
+                <p>You can strategize your way to the top. Beat fellow players to claim the number one spot on the rankings.</p>
+        
+        </div>
+<p id="registration"></p>
+<div id="rsvp">
+    <h2>RSVP</h2>
+    <div class="rsvp-container">
+        <div class="rsvp-para">
+             <p>Welcome friends! Here you can sign up for the chess meeting.
+                    This helps our staff with measuring the expected demand to 
+                    purchase more pieces and boards if needed. Signing up also
+                    gives access to weekly reminders. Lets challenge each other!
+                </p>
+        </div>
+        <div id="rsvp-participants">
+            <p>🎟️ DJ from Texas has RSVP'd.</p>
+            <p>🎟️ Amy from New York has RSVP'd.</p>
+            <p>🎟️ Teresa from Montana has RSVP'd.</p>
+        </div>
+        
+    </div>
+    <p id="RSVP-Counter"></p>
+
+    <!--- Sign RSVP Form --->
+    <div class="form-container">
+        <form id="rsvp-form" title="rsvp-form">
+            <label for="firstName">First Name: </label>
+            <input type="text" id="firstName" name="fName">
+            <label for="lastName">Last Name: </label>
+            <input type="text" id="lastName" name="lName">
+            <label for="sName">State: </label>
+            <input type="text" id="sName" name="sName">
+            <label for="fullEmail">Email: </label>
+            <input type="text" id="fullEmail" name="email">
+            <!-- Submit button -->
+            <button type="submit" id="rsvp-button">Submit RSVP</button>
+        </form>
+        
+    </div>      
+</div>
+ <div id="success-modal" class="modal">
+        <button id="modal-clear-button">❌</button>
+        <div class="modal-container">
+            
+            <div class="modal-item">
+                <p id="modal-text"> Thanks for joining us!</p>
+            </div>
+            <div class="modal-item">
+                <img id="modal-image" src="./img/DALL_E_2025-07-30_21.37.11_-_An_icon_of_a_happy_chess_piece__featuring_a_cartoon-style_white_king_with_a_smiling_face__expressive_eyes__and_rosy_cheeks._The_chess_piece_is_standin-removebg-preview.png"/>
+            </div>
+        </div>
+    </div>
+
+        <div id="chessAdvice">
+            <h2>Chess Advice</h2>
+            <h3> Chess tips</h3>
+            <ol id="chessTips">
+                <li>Learn the movements of pieces.</li>
+                <li>Fight for center control: The four spots in the center can impact your strategy.</li>
+                <li>Learn the value of pieces: Each piece is valued a different amount of points. Pawns are equal 1 point while knights are equal 3 points.</li>
+                <li>Remove opponent's chess pieces: taking out valuable pieces like the queen or rook.</li>
+                <li>Keep track at pieces: Sometimes you need to slow down and think for a second, rushing into traps can cost you the game.</li>
+                <li>Avoid bad positions: avoid bad positions like the knight be placed at the edge of the board.</li>
+                <li>Develop your pieces: Take time to move pieces into spots that allow for more reach.</li>
+                <li>Castle: This rule helps you place your king into a safer position. Try to do it early.</li>
+                <li>Avoid wasted moves: Move your queen or another piece too early can cause you to waste moves. This wastes time to develop or castle.<br> The opponent gets to develop as you try to protect a piece in a poor position.</li>
+            </ol>
+        </div>
+        <div class="links" id="majorLinks">
+                <h2>Links</h2>
+            <!-- This <a> block is one link.  Copy and paste all 6 lines to create another link. -->
+                <a class="block" href="https://frrls.net/griffin-spalding_county_public_library_services/index.php">
+                        <article>
+                            <h3>Library link</h3>
+                        </article>
+                        
+                </a>
+                <p>This is a link to the library where the chess meetings take place.
+                            There are other activities you might be interested in.
+                        </p>
+                <a class="block" href="https://www.chess.com/">
+                    <article>
+                        <h3>Chess.com</h3>    
+                    </article>
+                        
+                </a>
+                <p>This links a decent chess website where you can practice
+                            with bots.
+                </p>
+            </div>
+            
+       
+        </main>
+            
+        <!-- footer [PLACEHOLDER] [ADDED IN UNIT 3] -->
+         <footer>
+           <div class="contactInfo" id="cInfo">
+                <h2> Contact Information</h2>
+                <h4>Phone: (770) 412- 4770 </h4>
+                <p>Address: 800 Memorial Dr, Griffin, GA</p>
+                <div class="hoursOfOperation">
+                    <h4>Hours of Operation</h4>
+                    <p>Sundays: <strong>Closed</strong></p>
+                    <p>Mondays & Thursdays : 9am to 9pm</p>
+                    <p>All other days: 9am to 6pm</p>
+                </div>
+                
+           </div>
+            
+
+         </footer>
+        <!-- script [PLACEHOLDER] [ADDED IN UNIT 5] -->
+         <script type="text/javascript" src="./index.js" defer></script>
+        
+    </body>
+</html>
